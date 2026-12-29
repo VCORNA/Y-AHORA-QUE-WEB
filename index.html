@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>¿Y ahora qué? - Ayuda digital</title>
+
+    <link rel="stylesheet" href="css/estilos.css">
+    <link rel="manifest" href="manifest.json">
+
+</head>
+
+<body>
+    <header>
+        <h1>¿Y ahora qué?</h1>
+        <p>Tu guía de ayuda digital</p>
+    </header>
+
+    <main>
+
+        <div class="accesibilidad" aria-label="Opciones de accesibilidad">
+            <span>¿Necesitas ayuda para leer?</span>
+
+            <div class="controles-texto">
+                <button type="button" id="texto-menor" aria-label="Reducir tamaño del texto">
+                    A− Texto más pequeño
+                </button>
+
+                <button type="button" id="texto-mayor" aria-label="Aumentar tamaño del texto">
+                    A+ Texto más grande
+                </button>
+            </div>
+
+            <button type="button" id="leer-pagina">
+                🔊 Escuchar las instrucciones
+            </button>
+        </div>
+
+        <section class="bienvenida">
+            <h2>¡Hola! Estamos aquí para ayudarte.</h2>
+
+            <p>
+                No te preocupes. Vamos a explicarte qué puedes
+                hacer, paso a paso y con palabras sencillas.
+            </p>
+
+            <p><strong>¿Qué te ha ocurrido?</strong></p>
+        </section>
+
+        <button class="opcion" data-ayuda="mensaje">
+            He recibido un mensaje extraño
+        </button>
+
+        <button class="opcion" data-ayuda="estafa">
+            Creo que me han estafado
+        </button>
+
+        <button class="opcion" data-ayuda="cuenta">
+            No puedo entrar en mi cuenta
+        </button>
+
+        <section id="resultado" aria-live="polite" hidden>
+            <h2 id="titulo-ayuda"></h2>
+            <p id="texto-ayuda"></p>
+            <button class="opcion" id="volver">Volver a las opciones</button>
+        </section>
+    </main>
+
+    <footer>
+        No tienes que saber de tecnología para pedir ayuda.
+    </footer>
+
+    <script src="js/app.js" defer></script>
+
+</body>
+
+</html>
