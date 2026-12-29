@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f2f6fa;
+    color: #172b4d;
+    font-size: 20px;
+    line-height: 1.6;
+}
+
+header {
+    background-color: #174a7e;
+    color: white;
+    text-align: center;
+    padding: 28px 16px;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 36px;
+}
+
+main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 24px 18px;
+}
+
+.bienvenida {
+    text-align: center;
+}
+
+.bienvenida h2 {
+    font-size: 30px;
+}
+
+.opcion {
+    display: block;
+    width: 100%;
+    margin: 18px 0;
+    padding: 20px;
+    border: 3px solid #174a7e;
+    border-radius: 14px;
+    background-color: white;
+    color: #174a7e;
+    font-size: 22px;
+    font-weight: bold;
+    text-align: left;
+    cursor: pointer;
+}
+
+.opcion:hover,
+.opcion:focus-visible {
+    background-color: #e0efff;
+    outline: 3px solid #e3a008;
+    outline-offset: 3px;
+}
+
+#resultado {
+    margin-top: 24px;
+    padding: 20px;
+    border-left: 6px solid #237547;
+    border-radius: 8px;
+    background-color: #e5f5eb;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+footer {
+    padding: 20px;
+    text-align: center;
+    font-size: 16px;
+}
+
+
+/* Opciones de accesibilidad */
+.accesibilidad {
+    margin-bottom: 28px;
+    padding: 18px;
+    background-color: #ffffff;
+    border: 2px solid #174a7e;
+    border-radius: 14px;
+}
+
+.accesibilidad span {
+    display: block;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+.controles-texto {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.accesibilidad button {
+    min-height: 52px;
+    padding: 12px 16px;
+    border: 2px solid #174a7e;
+    border-radius: 10px;
+    background-color: #ffffff;
+    color: #174a7e;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.accesibilidad button:hover,
+.accesibilidad button:focus-visible {
+    background-color: #e0efff;
+    outline: 3px solid #e3a008;
+    outline-offset: 3px;
+}
+
+/* Adaptación a pantallas pequeñas */
+@media (max-width: 480px) {
+    body {
+        font-size: 19px;
+    }
+
+    header h1 {
+        font-size: 30px;
+    }
+
+    .bienvenida h2 {
+        font-size: 25px;
+    }
+
+    .opcion {
+        font-size: 20px;
+        padding: 18px;
+    }
+
+    .controles-texto {
+        flex-direction: column;
+    }
+
+    .accesibilidad button {
+        width: 100%;
+    }
+}
